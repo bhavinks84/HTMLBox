@@ -1,0 +1,6 @@
+# Qlik Sense Extension ignore files
+*.lnk
+*.qvf
+*.qvf.tmp
+Thumbs.db
+.DS_Store
